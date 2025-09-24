@@ -164,32 +164,6 @@ body {
     font-size: 1rem;
 }
 
-.call-btn {
-    display: inline-flex;
-    align-items: center;
-    gap: 10px;
-    padding: 15px 30px;
-    background: linear-gradient(135deg, #00ff88 0%, #00cc6a 100%);
-    color: #1a1a1a;
-    border: none;
-    border-radius: 30px;
-    font-weight: 600;
-    font-size: 0.9rem;
-    cursor: pointer;
-    transition: all 0.3s ease;
-    margin-top: 15px;
-    width: fit-content;
-}
-
-.call-btn:hover {
-    background: linear-gradient(135deg, #00cc6a 0%, #00b359 100%);
-    transform: translateY(-2px);
-    box-shadow: 0 8px 25px rgba(0, 255, 136, 0.3);
-}
-
-.call-btn i {
-    font-size: 1rem;
-}
 
 /* Vapi widget styling - only show when needed */
 vapi-widget {
@@ -946,11 +920,6 @@ vapi-widget.loaded {
         justify-content: center;
     }
     
-    .call-btn {
-        width: 100%;
-        max-width: 300px;
-        justify-content: center;
-    }
     
     
     .chat-bot-widget {

@@ -35,10 +35,6 @@
                     <i class="fas fa-comments"></i>
                     CHAT WITH AI
                 </button>
-                <button class="call-btn" onclick="initiateCall()">
-                    <i class="fas fa-phone"></i>
-                    CALL MY AI
-                </button>
             </div>
 
             <!-- Central Visual -->
@@ -254,48 +250,6 @@
 
     <script>
 
-        // Call Functions (Vapi Voice Assistant)
-        function initiateCall() {
-            // Check if we're on localhost
-            if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
-                // Show localhost message
-                alert('Voice call works on deployed website! Deploy to Vercel/Netlify to test the voice assistant. For now, use the chat bot! 🤖');
-                return;
-            }
-            
-            // Load Vapi widget dynamically on live site
-            if (!window.VapiWidget) {
-                loadVapiWidget();
-            } else {
-                window.VapiWidget.open();
-            }
-        }
-
-        function loadVapiWidget() {
-            // Create Vapi widget element
-            const vapiWidget = document.createElement('vapi-widget');
-            vapiWidget.setAttribute('assistant-id', 'c7a3875f-be0d-491b-8216-bb9667a8d077');
-            vapiWidget.setAttribute('public-key', '3222b304-2703-4ea1-916d-0f74637de3cc');
-            vapiWidget.classList.add('loaded');
-            document.body.appendChild(vapiWidget);
-
-            // Load Vapi script
-            const script = document.createElement('script');
-            script.src = 'https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js';
-            script.async = true;
-            script.type = 'text/javascript';
-            script.onload = () => {
-                // Wait a bit for widget to initialize
-                setTimeout(() => {
-                    if (window.VapiWidget) {
-                        window.VapiWidget.open();
-                    } else {
-                        alert('Voice assistant is loading... Please try again in a moment.');
-                    }
-                }, 1000);
-            };
-            document.head.appendChild(script);
-        }
 
         // Chat Bot Functions
         function toggleChatBot() {
