@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Miha K - Creative Developer</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-left">
+                <span class="logo">VC</span>
+            </div>
+            <nav class="header-right">
+                <a href="#projects" class="nav-link">PROJECTS</a>
+                <a href="#about" class="nav-link">ABOUT</a>
+                <div class="nav-dot"></div>
+            </nav>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content">
+            <!-- Left Content Area -->
+            <div class="left-content">
+                <h1 class="main-title">ai-powered chaos</h1>
+                <p class="main-description">Building wild web experiences with AI as my co-pilot. No degree, just pure creative madness and working apps.</p>
+                <a href="https://github.com/eXtrek4" target="_blank" class="visit-btn">
+                    VISIT GITHUB <i class="fas fa-arrow-right"></i>
+                </a>
+                <button class="chat-bot-btn" onclick="toggleChatBot()">
+                    <i class="fas fa-comments"></i>
+                    CHAT WITH AI
+                </button>
+                <button class="call-btn" onclick="initiateCall()">
+                    <i class="fas fa-phone"></i>
+                    CALL MY AI
+                </button>
+            </div>
+
+            <!-- Central Visual -->
+            <div class="central-visual">
+                <div class="image-container">
+                    <div class="curved-shape"></div>
+                    <div class="project-image">
+                        <div class="iframe-container">
+                            <div class="iframe-header">
+                                <div class="iframe-controls">
+                                    <div class="control-dot red"></div>
+                                    <div class="control-dot yellow"></div>
+                                    <div class="control-dot green"></div>
+                                </div>
+                                <div class="iframe-url" id="current-url">qr-order.me</div>
+                            </div>
+                            <iframe 
+                                id="project-iframe" 
+                                src="https://qr-order.me" 
+                                frameborder="0"
+                                allowfullscreen
+                                loading="lazy">
+                            </iframe>
+                            <div class="iframe-loading" id="iframe-loading">
+                                <div class="loading-spinner"></div>
+                                <span>Loading website...</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Right Project List -->
+            <div class="project-list">
+                <div class="project-item active" data-project="0">
+                    <div class="project-number">N. 01</div>
+                    <div class="project-info">
+                        <h3>qr-order.me</h3>
+                        <p>Restaurant ordering system that actually works. QR codes + food = magic.</p>
+                        <span class="project-year">Y. 2025</span>
+                    </div>
+                    <a href="https://qr-order.me" target="_blank" class="project-visit-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="project-item" data-project="1">
+                    <div class="project-number">N. 02</div>
+                    <div class="project-info">
+                        <h3>onemillionpump.com</h3>
+                        <p>Meme merchandise store with crypto vibes. Because why not?</p>
+                        <span class="project-year">Y. 2025</span>
+                    </div>
+                    <a href="https://onemillionpump.com" target="_blank" class="project-visit-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="project-item" data-project="2">
+                    <div class="project-number">N. 03</div>
+                    <div class="project-info">
+                        <h3>innobytes.io</h3>
+                        <p>Voice AI platform that talks back. The future is now, apparently.</p>
+                        <span class="project-year">Y. 2025</span>
+                    </div>
+                    <a href="https://innobytes.io" target="_blank" class="project-visit-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+
+                <div class="project-item" data-project="3">
+                    <div class="project-number">N. 04</div>
+                    <div class="project-info">
+                        <h3>zenthris.com</h3>
+                        <p>Social network that doesn't suck. Revolutionary concept, I know.</p>
+                        <span class="project-year">Y. 2025</span>
+                    </div>
+                    <a href="https://zenthris.com" target="_blank" class="project-visit-btn">
+                        <i class="fas fa-external-link-alt"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Right Sidebar Details -->
+            <div class="project-details">
+                <div class="project-counter">01/04</div>
+                <div class="project-specs">
+                    <div class="spec-item">
+                        <span class="spec-label">ROLE</span>
+                        <span class="spec-value">AI DEVELOPER / CHAOS CREATOR</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label">TOOLS</span>
+                        <span class="spec-value">CURSOR + COPILOT</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label">YEAR</span>
+                        <span class="spec-value">2025</span>
+                    </div>
+                    <div class="spec-item">
+                        <span class="spec-label">STATUS</span>
+                        <span class="spec-value">LIVE & KICKING</span>
+                    </div>
+                </div>
+                
+                <div class="tech-footer">
+                    <div class="tech-footer-header">
+                        <i class="fas fa-code"></i>
+                        <span>Tech Stack</span>
+                    </div>
+                    <div class="tech-footer-content">
+                        <div class="tech-row">
+                            <div class="tech-group">
+                                <span class="tech-group-label">AI Tools</span>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Lovable</span>
+                                    <span class="tech-tag">Cursor</span>
+                                    <span class="tech-tag">Replit</span>
+                                </div>
+                            </div>
+                            <div class="tech-group">
+                                <span class="tech-group-label">Databases</span>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Supabase</span>
+                                    <span class="tech-tag">MongoDB</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-row">
+                            <div class="tech-group">
+                                <span class="tech-group-label">Automation</span>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">N8N</span>
+                                </div>
+                            </div>
+                            <div class="tech-group">
+                                <span class="tech-group-label">Deployment</span>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Render</span>
+                                    <span class="tech-tag">Vercel</span>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="tech-row">
+                            <div class="tech-group">
+                                <span class="tech-group-label">Design</span>
+                                <div class="tech-tags">
+                                    <span class="tech-tag">Figma</span>
+                                    <span class="tech-tag">Figma Dev</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="scroll-indicator">
+                    <div class="scroll-line"></div>
+                    <div class="scroll-line"></div>
+                    <div class="scroll-line"></div>
+                    <div class="scroll-line"></div>
+                    <div class="scroll-line"></div>
+                </div>
+            </div>
+        </main>
+
+        <!-- About Section -->
+        <section id="about" class="about-section">
+            <div class="about-content">
+                <h2>the story</h2>
+                <p>I'm that guy who builds stuff with AI and it actually works. No fancy degree, no traditional coding knowledge, just pure determination and a lot of trial and error. I don't know how to write a single line of code, but I know how to use AI like it's my superpower.</p>
+                <p>My secret? I treat AI like a really smart coding buddy who never gets tired. We build together, break things together, and somehow end up with something that doesn't look like garbage. I've managed to create 4 working web applications that real people actually use - all powered by AI.</p>
+                <p>I won't write about my experience here because to me it's not that important anyway. I have no experience in this kind of work, while I was in other professions for 11 years. But that doesn't matter - what matters is that I can deliver results using AI.</p>
+                <p>If you're looking for someone who can help you leverage AI for your projects, or if you want to explore how AI can transform your business, hit me up! I might not know traditional coding, but I know how to make AI work magic.</p>
+                <div class="tech-stack">
+                    <span class="tech-item">AI Tools</span>
+                    <span class="tech-item">Web Apps</span>
+                    <span class="tech-item">Databases</span>
+                    <span class="tech-item">APIs</span>
+                    <span class="tech-item">Deployment</span>
+                </div>
+            </div>
+        </section>
+    </div>
+
+
+    <!-- Chat Bot Widget -->
+    <div id="chatBot" class="chat-bot-widget">
+        <div class="chat-header">
+            <div class="chat-title">
+                <i class="fas fa-robot"></i>
+                <span>AI Assistant</span>
+            </div>
+            <button class="chat-close" onclick="toggleChatBot()">
+                <i class="fas fa-times"></i>
+            </button>
+        </div>
+        <div class="chat-messages" id="chatMessages">
+            <div class="chat-message bot-message">
+                <div class="message-content">
+                    <i class="fas fa-robot"></i>
+                    <div class="message-text">
+                        Hey! I'm Miha's AI assistant. Ask me anything about his projects, skills, or experience! 🚀
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="chat-input-container">
+            <input type="text" id="chatInput" placeholder="Ask me anything about Miha..." maxlength="500">
+            <button id="chatSend" onclick="sendMessage()">
+                <i class="fas fa-paper-plane"></i>
+            </button>
+        </div>
+    </div>
+
+    <script>
+
+        // Call Functions (Vapi Voice Assistant)
+        function initiateCall() {
+            // Check if we're on localhost
+            if (window.location.hostname === 'localhost' || window.location.hostname === '127.0.0.1') {
+                // Show localhost message
+                alert('Voice call works on deployed website! Deploy to Vercel/Netlify to test the voice assistant. For now, use the chat bot! 🤖');
+                return;
+            }
+            
+            // Load Vapi widget dynamically on live site
+            if (!window.VapiWidget) {
+                loadVapiWidget();
+            } else {
+                window.VapiWidget.open();
+            }
+        }
+
+        function loadVapiWidget() {
+            // Create Vapi widget element
+            const vapiWidget = document.createElement('vapi-widget');
+            vapiWidget.setAttribute('assistant-id', 'c7a3875f-be0d-491b-8216-bb9667a8d077');
+            vapiWidget.setAttribute('public-key', '3222b304-2703-4ea1-916d-0f74637de3cc');
+            vapiWidget.classList.add('loaded');
+            document.body.appendChild(vapiWidget);
+
+            // Load Vapi script
+            const script = document.createElement('script');
+            script.src = 'https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js';
+            script.async = true;
+            script.type = 'text/javascript';
+            script.onload = () => {
+                // Wait a bit for widget to initialize
+                setTimeout(() => {
+                    if (window.VapiWidget) {
+                        window.VapiWidget.open();
+                    } else {
+                        alert('Voice assistant is loading... Please try again in a moment.');
+                    }
+                }, 1000);
+            };
+            document.head.appendChild(script);
+        }
+
+        // Chat Bot Functions
+        function toggleChatBot() {
+            const chatBot = document.getElementById('chatBot');
+            chatBot.classList.toggle('active');
+        }
+
+        function sendMessage() {
+            const input = document.getElementById('chatInput');
+            const message = input.value.trim();
+            
+            if (message === '') return;
+            
+            // Add user message
+            addMessage(message, 'user');
+            input.value = '';
+            
+            // Simulate AI response (you can replace this with actual AI API)
+            setTimeout(() => {
+                const response = getAIResponse(message);
+                addMessage(response, 'bot');
+            }, 1000);
+        }
+
+        function addMessage(text, sender) {
+            const messagesContainer = document.getElementById('chatMessages');
+            const messageDiv = document.createElement('div');
+            messageDiv.className = `chat-message ${sender}-message`;
+            
+            const icon = sender === 'user' ? 'fas fa-user' : 'fas fa-robot';
+            const messageContent = `
+                <div class="message-content">
+                    <i class="${icon}"></i>
+                    <div class="message-text">${text}</div>
+                </div>
+            `;
+            
+            messageDiv.innerHTML = messageContent;
+            messagesContainer.appendChild(messageDiv);
+            messagesContainer.scrollTop = messagesContainer.scrollHeight;
+        }
+
+        function getAIResponse(userMessage) {
+            const message = userMessage.toLowerCase();
+            
+            // Simple AI responses based on keywords
+            if (message.includes('project') || message.includes('work')) {
+                return "Miha has built 4 amazing projects! Check out qr-order.me (restaurant ordering), onemillionpump.com (crypto merch), innobytes.io (voice AI), and zenthris.com (social network). All built with AI assistance! 🤖";
+            } else if (message.includes('skill') || message.includes('technology')) {
+                return "Miha uses Cursor with Copilot, MongoDB, Supabase, Vercel, and various APIs. He's great at rapid prototyping and AI-assisted development. No formal degree, just pure skill! 💪";
+            } else if (message.includes('experience') || message.includes('background')) {
+                return "Miha is a self-taught developer who leverages AI tools to build professional web applications. He's created multiple production-ready projects using modern AI assistance tools. Pretty impressive! 🚀";
+            } else if (message.includes('contact') || message.includes('hire')) {
+                return "You can check out his GitHub profile or click the 'VISIT GITHUB' button above! He's available for projects and always excited to work on new challenges. 🎯";
+            } else if (message.includes('ai') || message.includes('artificial intelligence')) {
+                return "Miha is all about AI-powered development! He uses Cursor with Copilot, GPT API, Google Vision, and Vapi for voice AI. He treats AI like a coding buddy who never gets tired! 🤖✨";
+            } else {
+                return "That's a great question! Miha is a creative developer who builds wild web experiences with AI as his co-pilot. Feel free to ask about his projects, skills, or experience! 🚀";
+            }
+        }
+
+        // Allow Enter key to send message
+        document.getElementById('chatInput').addEventListener('keypress', function(e) {
+            if (e.key === 'Enter') {
+                sendMessage();
+            }
+        });
+
+        // Simple project switching
+        const projectItems = document.querySelectorAll('.project-item');
+        const projectDetails = document.querySelector('.project-details');
+        const projectCounter = document.querySelector('.project-counter');
+        
+        const projects = [
+            {
+                title: 'qr-order.me',
+                url: 'https://qr-order.me',
+                role: 'AI DEVELOPER / CHAOS CREATOR',
+                tools: 'CURSOR + COPILOT',
+                year: '2025',
+                status: 'LIVE & KICKING'
+            },
+            {
+                title: 'onemillionpump.com',
+                url: 'https://onemillionpump.com',
+                role: 'E-COMMERCE WIZARD',
+                tools: 'AI + CRYPTO',
+                year: '2025',
+                status: 'MAKING MONEY'
+            },
+            {
+                title: 'innobytes.io',
+                url: 'https://innobytes.io',
+                role: 'VOICE AI SPECIALIST',
+                tools: 'VAPI + MAGIC',
+                year: '2025',
+                status: 'TALKING BACK'
+            },
+            {
+                title: 'zenthris.com',
+                url: 'https://zenthris.com',
+                role: 'SOCIAL ARCHITECT',
+                tools: 'REAL-TIME + FUN',
+                year: '2025',
+                status: 'CONNECTING PEOPLE'
+            }
+        ];
+
+        const iframe = document.getElementById('project-iframe');
+        const currentUrl = document.getElementById('current-url');
+        const loading = document.getElementById('iframe-loading');
+        const projectSpecs = document.querySelector('.project-specs');
+
+        projectItems.forEach((item, index) => {
+            item.addEventListener('click', () => {
+                // Remove active class from all items
+                projectItems.forEach(p => p.classList.remove('active'));
+                // Add active class to clicked item
+                item.classList.add('active');
+                // Update counter
+                projectCounter.textContent = `${String(index + 1).padStart(2, '0')}/04`;
+                
+                // Update iframe with new project
+                const project = projects[index];
+                updateProjectDisplay(project);
+            });
+        });
+
+        function updateProjectDisplay(project) {
+            // Show loading
+            loading.style.display = 'flex';
+            iframe.style.opacity = '0';
+            
+            // Update URL display
+            currentUrl.textContent = project.title;
+            
+            // Update project specs
+            updateProjectSpecs(project);
+            
+            // Load new iframe
+            iframe.onload = () => {
+                loading.style.display = 'none';
+                iframe.style.opacity = '1';
+            };
+            
+            // Set new source
+            iframe.src = project.url;
+        }
+
+        function updateProjectSpecs(project) {
+            const specItems = projectSpecs.querySelectorAll('.spec-item');
+            const specValues = [
+                project.role,
+                project.tools,
+                project.year,
+                project.status
+            ];
+            
+            specItems.forEach((item, index) => {
+                const valueElement = item.querySelector('.spec-value');
+                if (valueElement && specValues[index]) {
+                    valueElement.textContent = specValues[index];
+                }
+            });
+        }
+    </script>
+</body>
+</html>
+
